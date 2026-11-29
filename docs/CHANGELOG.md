@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-11-29 (daily partner run 39, 06:36 CT)
+
+- Runner back. Connor merged trenches-hq PR 30 (Vivid Light Show page) at 2026-11-28 20:06 UTC (main now 336e3cd). Prospector runner run 141 (20:07 UTC) still failed instantly; Deploy app run 6 (20:10 UTC) got a runner and failed in 27 s; Deploy app run 7 (20:18 UTC) succeeded and deployed vivid-lightscapes via Actions with rollback target recorded. Actions billing therefore restored between 20:07 and 20:10 UTC. Log site changes workflow failed in 3 s on the merge push.
+- Prospector runner runs 142 (2026-11-29 01:18 to 02:08 UTC) and 143 (10:27 to 11:17 UTC) succeeded, 50 minutes each, with Claude calls, so API credit is restored. First working runs since run 61 (2026-11-04). The instant-failure streak ended at 53 (runs 89 to 141).
+- D1 (live): 902 events in 24 h (424 STATE_CHANGED, 128 PROSPECT_RESEARCH_RECEIVED, 128 QUALIFICATION_WORKFLOW_REQUESTED, 106 PROSPECT_SCORED, 94 LEAD_CREATED, 22 RESEARCH_REFRESHED_NO_STATE_RESET), first at 01:20 UTC. 94 leads created (Smyrna, La Vergne, Antioch, Nashville; plumbing, HVAC, tree service, roofing, electrical). prospecting_campaigns: 15 READY created 01:20 UTC, COMPLETED 56 to 60, 1 RUNNING, FAILED 394. HUMAN_REVIEW 739 to 819, QUALIFIED 23. runner last seen 11:17 UTC. 0 outreach emails (OUTREACH_ENABLED false since 2026-08-20). Flags unchanged since 2026-09-16.
+- Still open: Stripe key (day 7), Vivid batch drafts Nov 16 and Nov 23 untouched, Smartlead key, nine PRs unchanged since 2026-11-12, Deploy run 6 and Log site changes failures not diagnosed. Lightscout fired 2026-11-29 08:17 UTC, result not read.
+- Brief emailed with the ask moved to the review queue (819 HUMAN_REVIEW). No flag changes, no prompt edits. Dashboard snapshots/latest merged plus history/2026-11-29. Weekly self evaluation fires 2026-11-30 00:36 UTC.
+
 ## 2026-11-28 (daily partner run 38, 06:36 CT; covers the lost 2026-11-27 run 37)
 
 - Run 37 (2026-11-27 12:36 UTC) was lost: the trigger reached this session on 2026-11-28 at 12:37 UTC, a day late, alongside run 38. The session was idle; cause of the delayed delivery unknown. No brief, commit or dashboard write on 2026-11-27.
