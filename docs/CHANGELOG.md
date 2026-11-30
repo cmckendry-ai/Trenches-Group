@@ -3,6 +3,10 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-11-29 (weekly self evaluation 5, 18:36 CT)
+
+- docs/reviews/2026-11-29-weekly.md written. Verdict: Connor fixed Actions billing and API credit on 2026-11-28 afternoon, merged PR 30 (Vivid Light Show) and PR 33 (Skinny proposal P-1004), deployed twice through Actions; runner runs 142 to 144 produced 138 leads and 1,353 events on 2026-11-29; HUMAN_REVIEW 739 to 852 with OUTREACH_ENABLED false. Partner 5 of 7 runs (Nov 23 lost to its own open credential form, Nov 27 to a late trigger). Zero replies to seven briefs. Last week's change 1 (document ROUTINE-PROMPT.md) not done. Three changes: Connor decides HUMAN_REVIEW; partner commits five prompt changes on 2026-11-30; Connor's Stripe, Vivid batch and Smartlead key items. Dashboard merged, email sent.
+
 ## 2026-11-29 (daily partner run 39, 06:36 CT)
 
 - Runner back. Connor merged trenches-hq PR 30 (Vivid Light Show page) at 2026-11-28 20:06 UTC (main now 336e3cd). Prospector runner run 141 (20:07 UTC) still failed instantly; Deploy app run 6 (20:10 UTC) got a runner and failed in 27 s; Deploy app run 7 (20:18 UTC) succeeded and deployed vivid-lightscapes via Actions with rollback target recorded. Actions billing therefore restored between 20:07 and 20:10 UTC. Log site changes workflow failed in 3 s on the merge push.
