@@ -3,6 +3,15 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-11-30 (daily partner run 40, 06:36 CT)
+
+- Prospector runner runs 145 (2026-11-30 01:27 to 02:17 UTC) and 146 (11:39 to 12:29 UTC) succeeded; five working runs since 2026-11-28. Runner last seen 12:29 UTC.
+- D1 (live): 1,791 events in 24 h; 180 leads in the last 7 days (138 at the 2026-11-29 review, so 42 new overnight); HUMAN_REVIEW 882 (852 last night, 739 a week ago); QUALIFIED 23, of which 23 priority A or B with a phone; DISQUALIFIED 513. prospecting_campaigns READY 19, RUNNING 1, COMPLETED 64, FAILED 394. 0 outreach emails (OUTREACH_ENABLED false). Flags unchanged since 2026-09-16. New leads overnight in Smyrna, La Vergne, Nashville and Antioch across plumbing, landscaping, pest control, remodeling, HVAC, tree service and fencing.
+- business-partner/ROUTINE-PROMPT.md: PRACTICE NOTES block added after the first rule, documenting the run shape, dashboard merge limits, the CHANGELOG-only commit rule, gh api, Lightscout read, daily list_sessions, approval forms closed in turn, lost-day first line, repeated asks moving to the dashboard, standing facts. Change 2 of the 2026-11-29 review. No permission widened.
+- Vivid: third social batch draft landed 2026-11-30 00:14 UTC (week of Nov 30); Nov 16 and Nov 23 drafts still unanswered. Lightscout fired 08:17 UTC; result not read today (rule now in the file, read starts tomorrow).
+- No inbound client or prospect mail. trenches-hq: 11 PRs open (31, 32 new; nine unchanged since 2026-11-12). Monday Brief and Marketplace Monitor fire later this morning.
+- Brief emailed. Dashboard snapshots/latest merged plus history/2026-11-30.
+
 ## 2026-11-29 (weekly self evaluation 5, 18:36 CT)
 
 - docs/reviews/2026-11-29-weekly.md written. Verdict: Connor fixed Actions billing and API credit on 2026-11-28 afternoon, merged PR 30 (Vivid Light Show) and PR 33 (Skinny proposal P-1004), deployed twice through Actions; runner runs 142 to 144 produced 138 leads and 1,353 events on 2026-11-29; HUMAN_REVIEW 739 to 852 with OUTREACH_ENABLED false. Partner 5 of 7 runs (Nov 23 lost to its own open credential form, Nov 27 to a late trigger). Zero replies to seven briefs. Last week's change 1 (document ROUTINE-PROMPT.md) not done. Three changes: Connor decides HUMAN_REVIEW; partner commits five prompt changes on 2026-11-30; Connor's Stripe, Vivid batch and Smartlead key items. Dashboard merged, email sent.
