@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-01 (daily partner run 41, 06:36 CT)
+
+- Prospector runner run 147 (2026-12-01 02:10 to 03:01 UTC) succeeded; only one run in the last 24 h (two or three on prior days). Runner last seen 03:00 UTC.
+- D1 (live): 1,075 events in 24 h; 107 leads in 24 h, 245 in 7 days, 1,487 total; HUMAN_REVIEW 943 (882 yesterday, 739 a week ago); QUALIFIED 23 (all A or B with phone); DISQUALIFIED 517. prospecting_campaigns READY 19, RUNNING 1, COMPLETED 68, FAILED 394. 0 outreach emails. Flags unchanged since 2026-09-16.
+- Lightscout read for the first time (artifact 75a5db01, collection coverage): email-backfill-2026-12-01 checked 0 leads, found 0 emails; odd-day backfill pool exhausted for eleven runs (since 2026-11-11); 1,037 email-blank leads of which 492 have no website, 22 social or booking only, 523 already checked. Its docs ask for an owner decision to switch odd days to NEW LEADS or supply a Maps or browser tool. Note for future runs: query coverage with orderBy date desc and limit 2; an unsorted query returned 75 documents.
+- Monday Brief sent 2026-11-30 13:03 UTC (content not read). No client or prospect mail. Vivid batch drafts Nov 16, 23 and 30 unanswered. trenches-hq: 11 PRs open, unchanged. Stripe key still not entered; Stripe and the Vivid drafts moved to dashboard decisions only.
+- Brief emailed. Dashboard snapshots/latest merged plus history/2026-12-01.
+
 ## 2026-11-30 (daily partner run 40, 06:36 CT)
 
 - Prospector runner runs 145 (2026-11-30 01:27 to 02:17 UTC) and 146 (11:39 to 12:29 UTC) succeeded; five working runs since 2026-11-28. Runner last seen 12:29 UTC.
