@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-02 (daily partner run 42, 06:36 CT)
+
+- Prospector runner run 148 (2026-12-01 19:22 to 20:12 UTC) succeeded; one run per day for two days (two or three before). Runner last seen 2026-12-01T20:12Z. prospecting_campaigns READY 19 (newest 2026-12-01T20:04Z), RUNNING 1, COMPLETED 70 (+2), FAILED 394, PAUSED 2.
+- D1 (live): 1,095 events in 24 h (480 STATE_CHANGED, 170 PROSPECT_RESEARCH_RECEIVED, 169 QUALIFICATION_WORKFLOW_REQUESTED, 120 PROSPECT_SCORED, 107 LEAD_CREATED, 49 RESEARCH_REFRESHED_NO_STATE_RESET); leads 107 in 24 h, 287 in 7 d, 1,529 total (1,487 yesterday; the gap does not match 107 new, unexplained); HUMAN_REVIEW 983 (+40), QUALIFIED 23, DISQUALIFIED 519, NEW 3, AWAITING_REPLY 1. 0 outreach emails. Outreach and prospector flags unchanged since 2026-09-16. Note: `SELECT * FROM system_flags` was refused by the session permission classifier (the table holds a plaintext secret); read named keys only. Compound SELECTs over about six terms fail on D1; use scalar subqueries.
+- Lightscout: fired 2026-12-02 08:18 UTC (even day, NEW LEADS) but no coverage doc dated 2026-12-02 exists; newest is email-backfill-2026-12-01 (0 checked, 0 found, eleventh empty odd-day run). Odd-day decision asked a second time by email; moves to dashboard only from tomorrow.
+- Gmail: no client or prospect mail; Google Workspace payment received 2026-12-01. Books refresh ran 2026-11-30 for 19 s (Stripe not signed in). Vivid batch drafts Nov 16, 23, 30 untouched. trenches-hq: 11 PRs open and main unchanged (bb4fb15). No Connor session since 2026-11-29.
+- Brief emailed. Dashboard snapshots/latest merged (version 50) plus history/2026-12-02.
+
 ## 2026-12-01 (daily partner run 41, 06:36 CT)
 
 - Prospector runner run 147 (2026-12-01 02:10 to 03:01 UTC) succeeded; only one run in the last 24 h (two or three on prior days). Runner last seen 03:00 UTC.
