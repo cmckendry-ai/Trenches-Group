@@ -3,6 +3,15 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-03 (daily partner run 43, 06:36 CT)
+
+- Prospector runner run 149 (2026-12-02 16:10 to 17:00 UTC) succeeded; third day with one run. Output collapsed: 12 LEAD_CREATED and 135 events in 24 h against 107 and 1,095 the day before. prospecting_campaigns unchanged: READY 19 (newest 2026-12-01T20:04Z), RUNNING 1 (since 2026-11-29), COMPLETED 70, FAILED 394, PAUSED 2. Runner last seen 2026-12-02T17:00Z. Cause not investigated (run log not opened).
+- D1 (live): leads 12 in 24 h, 299 in 7 d, 1,541 total (+12, consistent); HUMAN_REVIEW 994 (+11), QUALIFIED 23, DISQUALIFIED 520, NEW 3, AWAITING_REPLY 1. 0 outreach emails. Outreach and prospector flags unchanged since 2026-09-16.
+- Lightscout: email-backfill-2026-12-03 checked 0, found 0 (twelfth empty odd-day run; 1,037 email-blank leads, 508 no website, 4 social only, 525 already checked). No coverage doc exists for the 2026-12-02 even-day run. Odd-day decision now on the dashboard only.
+- list_triggers (enabled) no longer shows the Hearth routines "Morning brief" and "Heartbeat"; both were listed 2026-12-02. Cause unknown, flagged to Connor.
+- Gmail: no client or prospect mail. Vivid batch drafts Nov 16, 23, 30 untouched. trenches-hq: 11 PRs open and main unchanged (bb4fb15). No Connor session since 2026-11-29.
+- Brief emailed (no new ask; four decisions on the dashboard). Dashboard snapshots/latest merged (version 51) plus history/2026-12-03.
+
 ## 2026-12-02 (daily partner run 42, 06:36 CT)
 
 - Prospector runner run 148 (2026-12-01 19:22 to 20:12 UTC) succeeded; one run per day for two days (two or three before). Runner last seen 2026-12-01T20:12Z. prospecting_campaigns READY 19 (newest 2026-12-01T20:04Z), RUNNING 1, COMPLETED 70 (+2), FAILED 394, PAUSED 2.
