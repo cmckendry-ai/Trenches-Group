@@ -3,6 +3,16 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-04 (daily partner run 44, 06:36 CT)
+
+- Runner runs 150 (2026-12-03 18:13 to 19:03 UTC) and 151 (2026-12-04 09:43 to 10:33 UTC) succeeded; cadence back to two a day. Output: 1 LEAD_CREATED and 67 events in 24 h.
+- Run 151 job log read (job 144959697509): 175 Claude discovery calls (Sonnet, about 13 s each) for one campaign, camp_7fadaa70 (Electrical, Eagleville TN); 167 DISCOVERY_INGESTED rounds each "received 8, queued 0, duplicates 8"; 6 ENRICHMENT_SAVED; 1 DISCOVERY_ERROR; no READY campaign claimed. This is the saturated-market discovery loop PR 22 says it fixes. prospecting_campaigns unchanged: READY 19 (newest 2026-12-01T20:04Z), RUNNING 1 (since 2026-11-29, likely this campaign), COMPLETED 70, FAILED 394. Runner last seen 2026-12-04T10:33Z. Ask to Connor: finish the campaign by hand or "pause prospector"; PR 22 as the durable fix.
+- D1 (live): leads 1 in 24 h, 300 in 7 d, 1,542 total; HUMAN_REVIEW 994 (unchanged), QUALIFIED 23, DISQUALIFIED 521, NEW 3, AWAITING_REPLY 1. 0 outreach emails. Flags unchanged since 2026-09-16.
+- Lightscout: no coverage doc for the 2026-12-04 even-day run (second even run with nothing); newest is email-backfill-2026-12-03 (0 checked, 0 found, twelfth empty odd run).
+- Routines: Vivid Outreach Reply Check ran 2026-12-04 03:02 UTC in 53 s (earlier runs 4 to 9 min), flagged as suspect. Morning brief and Heartbeat still absent from the enabled list. Weekly Insights fires 2026-12-04 22:04 UTC.
+- Gmail: TikTok for Business verification email only; no client or prospect mail. Vivid batch drafts Nov 16, 23, 30 untouched. trenches-hq: 11 PRs open and main unchanged (bb4fb15). No Connor session since 2026-11-29.
+- Brief emailed. Dashboard snapshots/latest merged (version 52) plus history/2026-12-04.
+
 ## 2026-12-03 (daily partner run 43, 06:36 CT)
 
 - Prospector runner run 149 (2026-12-02 16:10 to 17:00 UTC) succeeded; third day with one run. Output collapsed: 12 LEAD_CREATED and 135 events in 24 h against 107 and 1,095 the day before. prospecting_campaigns unchanged: READY 19 (newest 2026-12-01T20:04Z), RUNNING 1 (since 2026-11-29), COMPLETED 70, FAILED 394, PAUSED 2. Runner last seen 2026-12-02T17:00Z. Cause not investigated (run log not opened).
