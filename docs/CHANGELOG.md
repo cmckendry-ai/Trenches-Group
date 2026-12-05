@@ -3,6 +3,17 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-05 (daily partner run 45, 06:36 CT)
+
+- Runner unstuck. Campaign camp_7fadaa70 (Electrical, Eagleville TN) is COMPLETED, updated_at 2026-12-04T19:27:39Z; whether Connor or the runner set it is not visible in the Actions logs. Run 152 (Dec 4 19:06 to 19:57 UTC) still made 68 Claude discovery calls on it (48 rounds, all duplicates) before claiming camp_0aa20b26 and camp_98d1310d. Runs 153 (01:49 to 02:39 UTC) and 154 (10:44 to 11:35 UTC) green. Run 154 worked camp_4295c1e7 (HVAC, Franklin, RUNNING since Nov 30), camp_035fc485 and camp_3a19f1fd: 46 DISCOVERY_INGESTED rounds with varied terms (arborist, tree trimming, Painting, Roofing), 89 ENRICHMENT_SAVED, 17 PROVIDER_FAILED and 34 CLAUDE_ATTEMPT_FAILED (error payload not parsed). Runner last seen 2026-12-05T11:34:33Z.
+- D1: events_1d 1,541 (was 67). Leads 1,693 total (+151 in 24 h, 451 in 7 d). current_state: HUMAN_REVIEW 1,121 (was 994), DISQUALIFIED 545, QUALIFIED 23, NEW 3, AWAITING_REPLY 1. prospecting_campaigns: COMPLETED 78 (was 70), FAILED 394, PAUSED 2, READY 19 (newest 2026-12-05T11:24:03Z), RUNNING 1. EMAIL_SENT 7 d: 0. Flags unchanged since 2026-09-16.
+- Lightscout email-backfill-2026-12-05: 0 checked, 0 found, thirteenth empty odd-day run (1,038 email-blank, 509 no website, 4 social only, 525 already checked).
+- Routines: Morning brief and Heartbeat back in list_triggers, both updated 2026-12-04T23:49:48Z and bound to session_01DFNLAVMGq8NNn9nRkfbrnU (Connor re-created the binding). Weekly Insights ran 2026-12-04 22:04 UTC, 82 s, emailed "Trenches HQ Weekly Insights, week ending December 4, 2026". Vivid reply check 5 min again. Self Evaluation next 2026-12-07 00:36 UTC.
+- Gmail: TikTok for Business verification only. Vivid drafts Nov 16, 23, 30 unanswered. No new Connor session since Nov 29.
+- trenches-hq: main bb4fb15, 11 PRs open, unchanged.
+- Output: brief "Trenches partner brief, December 5" sent to cmckendry.ai@gmail.com; dashboard snapshots/latest v52 to v53 plus history/2026-12-05. Ask: 'pause prospector' or a one-hour review block.
+- Not done: run 154 failure reasons; Eagleville completion source (events table); Stripe.
+
 ## 2026-12-04 (daily partner run 44, 06:36 CT)
 
 - Runner runs 150 (2026-12-03 18:13 to 19:03 UTC) and 151 (2026-12-04 09:43 to 10:33 UTC) succeeded; cadence back to two a day. Output: 1 LEAD_CREATED and 67 events in 24 h.
