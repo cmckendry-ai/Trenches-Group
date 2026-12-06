@@ -3,6 +3,17 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-06 (daily partner run 46, 06:36 CT)
+
+- Anthropic API credit exhausted. Run 154 job log: last PROVIDER_SUCCESS 2026-12-05T11:30:12Z, first PROVIDER_FAILED with result "Credit balance is too low" at 2026-12-05T11:30:16Z (68 failures in that run; yesterday's entry called them "not root caused", which was a miss). Runs 155 (Dec 5 19:16 to 20:07 UTC, 392 failures, 17 campaigns), 156 (Dec 6 01:01 to 01:51 UTC, 385 failures, 17 campaigns) and 157 (Dec 6 08:54 to 09:45 UTC, 120 failures, 5 campaigns): every Claude call failed, no other failure reason. Six DISCOVERY_ERROR strikes mark a campaign FAILED, so 37 campaigns were failed without being searched (Spring Hill, Nolensville, Brentwood, Franklin trades). Same failure mode as 2026-10-30 to 2026-11-04.
+- D1: prospecting_campaigns COMPLETED 78, FAILED 431 (was 394), PAUSED 2, READY 0 (was 19), RUNNING 0 (was 1, camp_4295c1e7 HVAC Franklin). Newest FAILED created 2026-12-06T08:56:04Z, so the orchestrator keeps minting into a dead runner. Leads 1,693 total (unchanged), leads_1d 117 all from run 154, leads_7d 451. current_state: HUMAN_REVIEW 1,121, DISQUALIFIED 545, QUALIFIED 23, NEW 3, AWAITING_REPLY 1. events_1d 1,147 (STATE_CHANGED 544, PROSPECT_RESEARCH_RECEIVED 162, QUALIFICATION_WORKFLOW_REQUESTED 162, PROSPECT_SCORED 136, LEAD_CREATED 117). EMAIL_SENT 7 d: 0. Flags unchanged since 2026-09-16. Runner last seen 2026-12-06T09:44:44Z.
+- Lightscout: Dec 6 even-day run fired 08:17 UTC, no coverage doc by 12:40 UTC (third even run with no record: Dec 2, 4, 6). Newest doc still email-backfill-2026-12-05.
+- Routines: Morning brief ran 2026-12-05 14:10 UTC (2 min 28 s). Heartbeat 2026-12-06 01:40 UTC. Vivid reply check 2026-12-06 03:02 UTC, 2 min 50 s. Self Evaluation next 2026-12-07 00:36 UTC. Monday Brief, Marketplace Monitor and books refresh all fire 2026-12-07.
+- Gmail: nothing new in 2 days. Vivid drafts Nov 16, 23, 30 unanswered; Dec 6 batch due tonight. No new Connor session since Nov 29.
+- trenches-hq: main bb4fb15, 11 PRs open, unchanged.
+- Output: brief "Trenches partner brief, December 6" sent to cmckendry.ai@gmail.com; dashboard snapshots/latest v53 to v54 plus history/2026-12-06. Ask: top up credit with auto-reload, reply "credit back" for the campaign reset SQL.
+- Not done: reset SQL (needs Connor's go and a D1 write path); Eagleville completion source; Stripe.
+
 ## 2026-12-05 (daily partner run 45, 06:36 CT)
 
 - Runner unstuck. Campaign camp_7fadaa70 (Electrical, Eagleville TN) is COMPLETED, updated_at 2026-12-04T19:27:39Z; whether Connor or the runner set it is not visible in the Actions logs. Run 152 (Dec 4 19:06 to 19:57 UTC) still made 68 Claude discovery calls on it (48 rounds, all duplicates) before claiming camp_0aa20b26 and camp_98d1310d. Runs 153 (01:49 to 02:39 UTC) and 154 (10:44 to 11:35 UTC) green. Run 154 worked camp_4295c1e7 (HVAC, Franklin, RUNNING since Nov 30), camp_035fc485 and camp_3a19f1fd: 46 DISCOVERY_INGESTED rounds with varied terms (arborist, tree trimming, Painting, Roofing), 89 ENRICHMENT_SAVED, 17 PROVIDER_FAILED and 34 CLAUDE_ATTEMPT_FAILED (error payload not parsed). Runner last seen 2026-12-05T11:34:33Z.
