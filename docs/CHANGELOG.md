@@ -3,6 +3,10 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-06 (weekly self evaluation 6, 18:36 CT)
+
+- Review written to docs/reviews/2026-12-06-weekly.md. Runner best week then credit out Dec 5 11:30 UTC: 313 leads, 56 campaigns minted, then 1,037 failed Claude calls in runs 155 to 158 and at least 41 campaigns burned to FAILED; run 159 in progress at 00:16 UTC with a fresh campaign already FAILED. trenches-hq main bb4fb15, 0 commits, 11 PRs. HUMAN_REVIEW 852 to 1,121, 0 reviewed, 0 QUALIFIED new. Flags unchanged. Partner 7 of 7 runs, one misread (Dec 5 credit error). Marketplace Monitor and books refresh stopped by design again Nov 30 (no Chrome; Stripe sign-in expired). Lightscout 7 runs, nothing produced. Dec 6 Vivid batch draft not landed by 00:40 UTC Dec 7. Three Vivid Workers modified Nov 29 21:54 UTC outside the recorded Deploy run. Dashboard attention list rewritten (first time since Nov 8). Email sent.
+
 ## 2026-12-06 (daily partner run 46, 06:36 CT)
 
 - Anthropic API credit exhausted. Run 154 job log: last PROVIDER_SUCCESS 2026-12-05T11:30:12Z, first PROVIDER_FAILED with result "Credit balance is too low" at 2026-12-05T11:30:16Z (68 failures in that run; yesterday's entry called them "not root caused", which was a miss). Runs 155 (Dec 5 19:16 to 20:07 UTC, 392 failures, 17 campaigns), 156 (Dec 6 01:01 to 01:51 UTC, 385 failures, 17 campaigns) and 157 (Dec 6 08:54 to 09:45 UTC, 120 failures, 5 campaigns): every Claude call failed, no other failure reason. Six DISCOVERY_ERROR strikes mark a campaign FAILED, so 37 campaigns were failed without being searched (Spring Hill, Nolensville, Brentwood, Franklin trades). Same failure mode as 2026-10-30 to 2026-11-04.
