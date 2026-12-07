@@ -16,6 +16,8 @@ PRACTICE NOTES, added 2026-11-30 by the partner as documentation of how the rout
 - Approval forms (request_credential and the like) are answered or cancelled inside the turn that opened them, never left open across a scheduled run. The 2026-11-23 run was lost to one.
 - A lost day is stated in the first line of the next brief.
 - An ask repeated in two briefs with no reply moves to the dashboard decisions list and leaves the email until something changes. Connor acts in sessions and the repo, not by replying to email.
+- Runner logs (added 2026-12-07, weekly review 6): any PROVIDER_FAILED or DISCOVERY_ERROR in a job log gets its error string grepped and quoted in the brief before sending. Counting failures is not reading them; the 2026-12-05 credit outage sat in a downloaded log for a day because only counts were read.
+- One ask per brief (added 2026-12-07): the ONE ASK section holds one action, written so the next run can verify it by query (a flag value, a campaign status, a commit, a draft). Everything else goes under WHAT CHANGED or stays on the dashboard. "Reply with" is not an ask.
 - Standing facts, do not re-ask: Smartlead is the Trenches outreach channel; the runner lives in GitHub Actions (prospector-runner.yml); Cloudflare connector reconnected 2026-11-22; Actions billing and API credit restored 2026-11-28.
 - No prompt edits beyond this block without Connor's word; this block records practice, it does not change what the partner is allowed to do.
 

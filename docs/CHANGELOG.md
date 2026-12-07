@@ -3,6 +3,15 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-07 (daily partner run 47, 06:36 CT)
+
+- Credit still out. Runs 159 (Dec 7 00:16 to 01:06 UTC, 336 failed Claude calls, 14 campaigns, Columbia and Lebanon) and 160 (08:34 to 09:24 UTC, 72 failed calls, 3 campaigns, Lebanon): every call "Credit balance is too low". Failed calls since Dec 5 11:30 UTC: 1,445. prospecting_campaigns: FAILED 451 (57 with updated_at after 2026-12-05T11:30Z, all with last_error containing the credit string), COMPLETED 78, PAUSED 2, READY 0, RUNNING 0. Runner last seen 2026-12-07T09:24:43Z. events_1d 0, leads_1d 0, last event 2026-12-05T11:30:26Z. Leads 1,693; HUMAN_REVIEW 1,121, QUALIFIED 23, DISQUALIFIED 545. Flags unchanged since 2026-09-16.
+- Reset SQL for Connor written into the brief (SELECT count, then UPDATE status to READY and clear last_error, last_stage, runner_id, claimed_at, started_at, completed_at where status FAILED, updated_at after 2026-12-05T11:30Z and last_error LIKE the credit string). To be run only after the top-up, by Connor, via wrangler d1 execute or the D1 console. Partner cannot write D1.
+- Vivid: the Dec 6 social batch draft never landed (newest draft still Nov 30 00:14 UTC). Lightscout email-backfill-2026-12-07: 0 checked, 0 found, fourteenth empty odd run.
+- Gmail: nothing in 2 days. No new Connor session. trenches-hq main bb4fb15, 11 PRs unchanged. Monday Brief, books refresh and Marketplace Monitor fire after this run (13:03, 13:05, 13:50 UTC).
+- ROUTINE-PROMPT.md PRACTICE NOTES: two rules added as documentation per weekly review 6 change 2 (grep and quote runner error strings; one verifiable ask per brief).
+- Output: brief "Trenches partner brief, December 7" sent; dashboard v55 to v56 plus history/2026-12-07.
+
 ## 2026-12-06 (weekly self evaluation 6, 18:36 CT)
 
 - Review written to docs/reviews/2026-12-06-weekly.md. Runner best week then credit out Dec 5 11:30 UTC: 313 leads, 56 campaigns minted, then 1,037 failed Claude calls in runs 155 to 158 and at least 41 campaigns burned to FAILED; run 159 in progress at 00:16 UTC with a fresh campaign already FAILED. trenches-hq main bb4fb15, 0 commits, 11 PRs. HUMAN_REVIEW 852 to 1,121, 0 reviewed, 0 QUALIFIED new. Flags unchanged. Partner 7 of 7 runs, one misread (Dec 5 credit error). Marketplace Monitor and books refresh stopped by design again Nov 30 (no Chrome; Stripe sign-in expired). Lightscout 7 runs, nothing produced. Dec 6 Vivid batch draft not landed by 00:40 UTC Dec 7. Three Vivid Workers modified Nov 29 21:54 UTC outside the recorded Deploy run. Dashboard attention list rewritten (first time since Nov 8). Email sent.
