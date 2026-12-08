@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-08 (daily partner run 48, 06:36 CT)
+
+- Credit outage day 4. Runs 161 (2026-12-07T22:54Z, 72 failed calls, 3 campaigns) and 162 (2026-12-08T08:14Z, 372 failed calls, 16 campaigns) all returned "Credit balance is too low". 1,889 failed calls since 2026-12-05T11:30Z. Campaigns FAILED 469 (75 with the credit error since 2026-12-05T11:30Z), READY 1, RUNNING 1 (Manchester, minted 09:00Z). 0 rows updated_by connor, so the Dec 7 reset was not run. Leads 1,693, HUMAN_REVIEW 1,121, 0 events since 2026-12-05T11:30:26Z. Flags unchanged.
+- Monday routines read: Monday Brief ran 52 s (Skinny has two offers on file, P-1004 and Q-1004; Benson Q-1006 opened 15 times, not approved; Vivid Google Cloud free trial ends about 2027-01-09; 2 priority A and 4 priority B leads in HUMAN_REVIEW; Stripe failed for it too). Books refresh stopped in 14 s (Stripe connector sign-in expired). Marketplace Monitor stopped in 17 s (no Chrome in the cloud).
+- Vivid: Dec 6 social draft never landed (newest draft 2026-11-30T00:14Z). Lightscout even-day run at 08:17Z wrote no coverage doc, fifth even day in a row. Reply check 03:02Z, 6 min, no lead emails.
+- Brief sent with ONE ASK: set PROSPECTOR_ORCHESTRATOR_ENABLED to false until credit returns (verifiable by flag query). Top-up and reset SQL moved to dashboard decisions after two briefs without reply.
+- Dashboard v56 to v57 plus history/2026-12-08. trenches-hq main bb4fb15, 11 PRs open. No new sessions since 2026-11-29.
+
 ## 2026-12-07 (daily partner run 47, 06:36 CT)
 
 - Credit still out. Runs 159 (Dec 7 00:16 to 01:06 UTC, 336 failed Claude calls, 14 campaigns, Columbia and Lebanon) and 160 (08:34 to 09:24 UTC, 72 failed calls, 3 campaigns, Lebanon): every call "Credit balance is too low". Failed calls since Dec 5 11:30 UTC: 1,445. prospecting_campaigns: FAILED 451 (57 with updated_at after 2026-12-05T11:30Z, all with last_error containing the credit string), COMPLETED 78, PAUSED 2, READY 0, RUNNING 0. Runner last seen 2026-12-07T09:24:43Z. events_1d 0, leads_1d 0, last event 2026-12-05T11:30:26Z. Leads 1,693; HUMAN_REVIEW 1,121, QUALIFIED 23, DISQUALIFIED 545. Flags unchanged since 2026-09-16.
