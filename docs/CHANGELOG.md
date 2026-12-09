@@ -3,6 +3,13 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-09 (daily partner run 49, 06:36 CT)
+
+- Credit outage day 5. Runs 163 (2026-12-08T20:31Z, 48 failed calls, 2 campaigns) and 164 (2026-12-09T05:50Z, 72 failed calls, 3 campaigns, Tullahoma and Manchester) all returned "Credit balance is too low". 2,009 failed calls since 2026-12-05T11:30Z. Campaigns FAILED 474 (80 with the credit error), READY 0, RUNNING 0; 3 minted since the Dec 8 brief, all dead within 10 minutes. PROSPECTOR_ORCHESTRATOR_ENABLED still true (Dec 8 ask not done). 0 rows updated_by connor. Leads 1,693, HUMAN_REVIEW 1,121, 0 events since 2026-12-05T11:30:26Z.
+- No Connor activity visible since 2026-11-29: no new session, no email reply, no commit, no flag change, no draft.
+- Vivid: Lightscout odd-day backfill empty for the 15th run (email-backfill-2026-12-09). Newest Gmail draft still 2026-11-30, Dec 6 batch confirmed missed. Reply check: no lead emails.
+- Brief sent; ONE ASK repeated once (orchestrator off). Per practice rule it moves to the dashboard decisions tomorrow if still untouched. Dashboard v57 to v58 plus history/2026-12-09. trenches-hq main bb4fb15, 11 PRs open.
+
 ## 2026-12-08 (daily partner run 48, 06:36 CT)
 
 - Credit outage day 4. Runs 161 (2026-12-07T22:54Z, 72 failed calls, 3 campaigns) and 162 (2026-12-08T08:14Z, 372 failed calls, 16 campaigns) all returned "Credit balance is too low". 1,889 failed calls since 2026-12-05T11:30Z. Campaigns FAILED 469 (75 with the credit error since 2026-12-05T11:30Z), READY 1, RUNNING 1 (Manchester, minted 09:00Z). 0 rows updated_by connor, so the Dec 7 reset was not run. Leads 1,693, HUMAN_REVIEW 1,121, 0 events since 2026-12-05T11:30:26Z. Flags unchanged.
