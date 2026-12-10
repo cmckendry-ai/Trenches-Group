@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-10 (daily partner run 50, 06:36 CT)
+
+- Credit outage day 6. Runs 165 (2026-12-09T21:06Z, 372 failed calls, 16 campaigns, Tullahoma and Shelbyville) and 166 (2026-12-10T09:42Z, 120 failed calls, 5 campaigns, Shelbyville and Murfreesboro) all returned "Credit balance is too low". 2,501 failed calls since 2026-12-05T11:30Z. Campaigns FAILED 494 (100 with the credit error), READY 0, RUNNING 0; 20 minted since the Dec 9 brief, all dead within 15 minutes. PROSPECTOR_ORCHESTRATOR_ENABLED still true; 0 rows updated_by connor. Leads 1,693, HUMAN_REVIEW 1,121, 0 events since 2026-12-05T11:30:26Z.
+- No Connor activity visible since 2026-11-29 (day 11): no session, reply, commit, flag change or draft.
+- Vivid: Lightscout even-day run at 08:17Z wrote no coverage doc, sixth even day in a row (newest doc email-backfill-2026-12-09). Newest Gmail draft still 2026-11-30. Reply check: no lead emails.
+- Orchestrator-off ask moved to dashboard decisions after two unanswered briefs. New ONE ASK: disable the Prospector runner workflow in GitHub until the top-up (keeps minted campaigns READY, stops about 150 Actions minutes a day). Verifiable by workflow state via gh api.
+- Dashboard v58 to v59 plus history/2026-12-10. trenches-hq main bb4fb15, 11 PRs open.
+
 ## 2026-12-09 (daily partner run 49, 06:36 CT)
 
 - Credit outage day 5. Runs 163 (2026-12-08T20:31Z, 48 failed calls, 2 campaigns) and 164 (2026-12-09T05:50Z, 72 failed calls, 3 campaigns, Tullahoma and Manchester) all returned "Credit balance is too low". 2,009 failed calls since 2026-12-05T11:30Z. Campaigns FAILED 474 (80 with the credit error), READY 0, RUNNING 0; 3 minted since the Dec 8 brief, all dead within 10 minutes. PROSPECTOR_ORCHESTRATOR_ENABLED still true (Dec 8 ask not done). 0 rows updated_by connor. Leads 1,693, HUMAN_REVIEW 1,121, 0 events since 2026-12-05T11:30:26Z.
