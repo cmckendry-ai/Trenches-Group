@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-11 (daily partner run 51, 06:36 CT)
+
+- Credit outage day 7. Run 167 (2026-12-11T03:32Z, 392 failed calls, 17 campaigns, Smyrna and Murfreesboro) all returned "Credit balance is too low". 2,893 failed calls since 2026-12-05T11:30Z. Campaigns FAILED 510 (116 with the credit error), RUNNING 1, READY 0; 17 minted since the Dec 10 brief. Prospector runner workflow still active (id 392360867, API state read 12:37Z). PROSPECTOR_ORCHESTRATOR_ENABLED still true; 0 rows updated_by connor. Leads 1,693, HUMAN_REVIEW 1,121, 0 events since 2026-12-05T11:30:26Z.
+- No Connor activity visible since 2026-11-29 (day 12). Eleven briefs since Dec 1, zero replies.
+- Vivid: Lightscout backfill empty for the 16th run (email-backfill-2026-12-11, about 101 pending upload). Newest Gmail draft still 2026-11-30. Reply check: no lead emails.
+- Inbox: Google Workspace admin notice (Google Search privacy setting before 2027-01-12), Google Play notice, Google Ads credit promo. No client mail.
+- ONE ASK repeated once (disable the runner workflow); moves to the dashboard tomorrow if untouched. Dashboard v59 to v60 plus history/2026-12-11. trenches-hq main bb4fb15, 11 PRs open.
+
 ## 2026-12-10 (daily partner run 50, 06:36 CT)
 
 - Credit outage day 6. Runs 165 (2026-12-09T21:06Z, 372 failed calls, 16 campaigns, Tullahoma and Shelbyville) and 166 (2026-12-10T09:42Z, 120 failed calls, 5 campaigns, Shelbyville and Murfreesboro) all returned "Credit balance is too low". 2,501 failed calls since 2026-12-05T11:30Z. Campaigns FAILED 494 (100 with the credit error), READY 0, RUNNING 0; 20 minted since the Dec 9 brief, all dead within 15 minutes. PROSPECTOR_ORCHESTRATOR_ENABLED still true; 0 rows updated_by connor. Leads 1,693, HUMAN_REVIEW 1,121, 0 events since 2026-12-05T11:30:26Z.
