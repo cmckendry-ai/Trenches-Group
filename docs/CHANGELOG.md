@@ -3,6 +3,15 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-12 (daily partner run 52, 06:36 CT)
+
+- Credit outage day 8. Run 168 (2026-12-11T20:56Z, 48 failed calls, 2 Smyrna campaigns); run 169 (2026-12-12T11:10Z) claimed nothing and idled 50 minutes. 2,941 failed calls since 2026-12-05T11:30Z. Campaigns FAILED 512 (118 with the credit error), READY 0, RUNNING 0; newest campaign 2026-12-11T20:58Z.
+- Root cause of the pause, from trenches-os-api/recovered/prospector-jobs.js and the prospector_jobs table: 140 active WEBSITE jobs, cadence_days 21, all with last_run_at between 2026-11-29T01:20Z and 2026-12-11T20:58Z, so runDueProspectorJobsForOffering returns NO_DUE_JOBS until 2026-12-20T01:20Z. Caps: PROSPECTOR_JOBS_PER_DAY 20, PROSPECTOR_JOBS_MAX_BACKLOG 20. Orchestrator-off and workflow-off asks are moot until then and left the brief; the top-up ask returned with the Dec 20 deadline.
+- Weekly Insights (2026-12-11T22:05Z) reached the same findings independently and proposes moving partner asks to a channel Connor reads.
+- Workflow still active; PROSPECTOR_ORCHESTRATOR_ENABLED still true; 0 rows updated_by connor. Leads 1,693, HUMAN_REVIEW 1,121, 0 events since 2026-12-05T11:30:26Z. No Connor activity since 2026-11-29 (day 13).
+- Vivid: Lightscout even-day run wrote no coverage doc (seventh even day). Newest draft still 2026-11-30. Reply check: no lead emails.
+- Dashboard v60 to v61 plus history/2026-12-12. trenches-hq main bb4fb15, 11 PRs open.
+
 ## 2026-12-11 (daily partner run 51, 06:36 CT)
 
 - Credit outage day 7. Run 167 (2026-12-11T03:32Z, 392 failed calls, 17 campaigns, Smyrna and Murfreesboro) all returned "Credit balance is too low". 2,893 failed calls since 2026-12-05T11:30Z. Campaigns FAILED 510 (116 with the credit error), RUNNING 1, READY 0; 17 minted since the Dec 10 brief. Prospector runner workflow still active (id 392360867, API state read 12:37Z). PROSPECTOR_ORCHESTRATOR_ENABLED still true; 0 rows updated_by connor. Leads 1,693, HUMAN_REVIEW 1,121, 0 events since 2026-12-05T11:30:26Z.
