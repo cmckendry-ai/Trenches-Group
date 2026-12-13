@@ -3,6 +3,15 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-13 (daily partner run 53, 06:36 CT)
+
+- Runner: run 170 (02:57 to 03:48 UTC) claimed nothing, idle 50 min, 287 log lines. Credit out day 9. Failed calls since Dec 5 11:30 UTC still 2,941. Workflow 392360867 active.
+- D1 unchanged: events_1d 0, last event 2026-12-05T11:30:26Z, leads 1,693 (HUMAN_REVIEW 1,121, QUALIFIED 23, DISQUALIFIED 545, NEW 3, AWAITING_REPLY 1), campaigns FAILED 512 (118 credit kills), COMPLETED 78, PAUSED 2, READY 0, RUNNING 0, newest campaign 2026-12-11T20:58:05Z, reset rows 0, emails_7d 0. Flags unchanged.
+- Connor: two personal sessions on 2026-12-12 at 17:04 and 17:07 UTC (address lookups), none on Trenches. First visible activity since 2026-11-29. 13 briefs, 0 replies.
+- Vivid: Lightscout wrote email-backfill-2026-12-13 (0 checked, 0 found, seventeenth empty, its note asks for an owner decision). Newest draft still 2026-11-30T00:14Z; PC batch due about 2026-12-14T00:14Z. No lead emails. Inbox: one Squarespace promo.
+- trenches-hq main bb4fb15, 11 PRs open. Brief sent "Trenches partner brief, December 13". Ask unchanged: top up before 2026-12-20T01:20Z, then reset SQL. Dashboard v62, history/2026-12-13.
+- Weekly self evaluation 7 fires 2026-12-14T00:36Z.
+
 ## 2026-12-12 (daily partner run 52, 06:36 CT)
 
 - Credit outage day 8. Run 168 (2026-12-11T20:56Z, 48 failed calls, 2 Smyrna campaigns); run 169 (2026-12-12T11:10Z) claimed nothing and idled 50 minutes. 2,941 failed calls since 2026-12-05T11:30Z. Campaigns FAILED 512 (118 with the credit error), READY 0, RUNNING 0; newest campaign 2026-12-11T20:58Z.
