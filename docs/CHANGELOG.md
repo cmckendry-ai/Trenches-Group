@@ -3,6 +3,10 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-14 (weekly self evaluation 7, fired 00:36 UTC)
+
+- Wrote docs/reviews/2026-12-13-weekly.md. Week to Dec 13: 0 events, 0 leads, 1,904 failed Claude calls (runs 159 to 168), 78 campaigns FAILED unsearched (118 since Dec 5), runs 169 to 171 idle, orchestrator out of due jobs until 2026-12-20T01:20Z. Daily runs 47 to 53 all landed. Partner fault: four briefs asked for a stop-loss the system applied itself; the orchestrator code was read on day 6 instead of day 1. Connor: two personal sessions Dec 12, nothing on Trenches, 13 briefs 0 replies. Vivid Dec 13 batch draft missing at 00:36 UTC (second miss). Decisions: top-up before Dec 20, one push notification a day, pause Lightscout. Dashboard v63, email sent.
+
 ## 2026-12-13 (daily partner run 53, 06:36 CT)
 
 - Runner: run 170 (02:57 to 03:48 UTC) claimed nothing, idle 50 min, 287 log lines. Credit out day 9. Failed calls since Dec 5 11:30 UTC still 2,941. Workflow 392360867 active.
