@@ -3,6 +3,16 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-14 (daily partner run 54, 06:36 CT)
+
+- Runner: run 172 (07:58 to 08:48 UTC) claimed nothing, idle, 287 lines. Credit out day 10. Failed calls since Dec 5 still 2,941. Workflow active. Orchestrator mints again 2026-12-20T01:20Z.
+- D1 unchanged: events_1d 0, last event 2026-12-05T11:30:26Z, leads 1,693 (HUMAN_REVIEW 1,121, QUALIFIED 23, DISQUALIFIED 545, NEW 3, AWAITING_REPLY 1), campaigns FAILED 512 (118 credit kills), COMPLETED 78, PAUSED 2, READY 0, RUNNING 0, minted since Dec 13 brief 0, reset rows 0, flags moved 0.
+- Lightscout: Dec 14 08:20 UTC wrote hendersonville-gallatin-new-categories-2026-12-14, mode new leads, 3 leads written, 3 with email, status partial. First output since Oct 31. The weekly review's pause recommendation is withdrawn; the brief now asks to point odd days at new leads.
+- Vivid: Dec 13 social batch draft never landed (newest draft 2026-11-30T00:14Z), second miss. No lead emails, inbox empty.
+- Connor: personal CLI session touched 2026-12-14T00:18Z; nothing on Trenches. 14 briefs, 0 replies. Push channel not yet approved, not used.
+- ROUTINE-PROMPT.md PRACTICE NOTES: loop rule added (weekly review 7, change 3).
+- trenches-hq main bb4fb15, 11 PRs. Brief sent "Trenches partner brief, December 14". Dashboard v64, history/2026-12-14.
+
 ## 2026-12-14 (weekly self evaluation 7, fired 00:36 UTC)
 
 - Wrote docs/reviews/2026-12-13-weekly.md. Week to Dec 13: 0 events, 0 leads, 1,904 failed Claude calls (runs 159 to 168), 78 campaigns FAILED unsearched (118 since Dec 5), runs 169 to 171 idle, orchestrator out of due jobs until 2026-12-20T01:20Z. Daily runs 47 to 53 all landed. Partner fault: four briefs asked for a stop-loss the system applied itself; the orchestrator code was read on day 6 instead of day 1. Connor: two personal sessions Dec 12, nothing on Trenches, 13 briefs 0 replies. Vivid Dec 13 batch draft missing at 00:36 UTC (second miss). Decisions: top-up before Dec 20, one push notification a day, pause Lightscout. Dashboard v63, email sent.
