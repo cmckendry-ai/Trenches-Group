@@ -3,6 +3,16 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-15 (daily partner run 55, 06:36 CT)
+
+Credit out day 11. Prospector runner run 173 (05:13 to 06:03 UTC) idle: 287 log lines, 0 Claude calls, 0 campaigns. Failed calls since Dec 5 still 2,941; FAILED campaigns with the credit error still 118; reset rows 0; flags moved 0; campaigns minted since Dec 14 brief 0. Orchestrator mints again 2026-12-20T01:20Z (under 5 days). D1 unchanged for 10 days: 1,693 leads, 1,121 HUMAN_REVIEW, last event 2026-12-05T11:30Z.
+
+Monday routines read: Monday Brief (Dec 14 13:05 UTC, 52 s) sent with seven asks, Stripe refused again, named the three A leads at score 80 (Mendoza Tree Expert, R and R HVAC, Kings Tree Services). Books refresh (13:06, 10 s) stopped because Stripe is missing, eleventh Monday. Marketplace Monitor (13:50, 11 s) stopped with no Chrome, twelfth Monday. Reply Check Dec 15 03:02 UTC, 68 s: 547 completed leads (was 536 on Dec 13), 0 genuine replies, one bounce; the Smartlead sequences are still sending.
+
+Lightscout Dec 15 (odd day): email-backfill-2026-12-15 empty, eighteenth empty backfill, same owner-decision ask. Inbox: Stripe fee-date notice and a Google Meet admin setting due Jan 4, no client mail. Vivid drafts unchanged (newest Nov 30). Connor: nothing on Trenches; 15 briefs, 0 replies. trenches-hq main bb4fb15, 11 PRs, workflow active.
+
+Brief sent: "Trenches partner brief, December 15". One ask unchanged: top up with auto-reload and run the Dec 7 reset SQL before Dec 20 01:20 UTC. Dashboard v65 with history/2026-12-15. No flags, no deploys, no D1 writes.
+
 ## 2026-12-14 (daily partner run 54, 06:36 CT)
 
 - Runner: run 172 (07:58 to 08:48 UTC) claimed nothing, idle, 287 lines. Credit out day 10. Failed calls since Dec 5 still 2,941. Workflow active. Orchestrator mints again 2026-12-20T01:20Z.
