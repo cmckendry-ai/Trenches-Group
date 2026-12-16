@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-16 (daily partner run 56, 06:36 CT)
+
+Credit out day 12. Prospector runner run 174 (01:16 to 02:06 UTC) idle: 287 log lines, 0 Claude calls, 0 campaigns. Run 175 started 12:32 UTC and was still running at brief time (runner_status last seen 12:36:52 UTC); its log is read tomorrow. Failed calls since Dec 5 still 2,941; FAILED campaigns with the credit error 118; reset rows 0; flags moved 0; campaigns minted since the Dec 15 brief 0. Orchestrator mints again 2026-12-20T01:20Z (under 4 days). D1 unchanged for 11 days: 1,693 leads, 1,121 HUMAN_REVIEW, last event 2026-12-05T11:30Z.
+
+Lightscout Dec 16 (even day, new leads): spring-hill-gallatin-new-categories-2026-12-16, 0 leads written, status partial; search and WebFetch only, candidates were chains, multi-location operators, a 0-review listing or already in the table. Even days have now produced 3 leads (Dec 14) and 0 (Dec 16) since they came back. Inbox 24 h: nothing. No LS-ERROR or reply alerts. Vivid drafts unchanged (newest Nov 30). Connor: no new session since Dec 14 00:18 UTC; 16 briefs, 0 replies. trenches-hq main bb4fb15, 11 PRs, workflow active.
+
+Brief sent: "Trenches partner brief, December 16". One ask unchanged: top up with auto-reload and run the Dec 7 reset SQL before Dec 20 01:20 UTC. Dashboard v66 with history/2026-12-16. No flags, no deploys, no D1 writes.
+
 ## 2026-12-15 (daily partner run 55, 06:36 CT)
 
 Credit out day 11. Prospector runner run 173 (05:13 to 06:03 UTC) idle: 287 log lines, 0 Claude calls, 0 campaigns. Failed calls since Dec 5 still 2,941; FAILED campaigns with the credit error still 118; reset rows 0; flags moved 0; campaigns minted since Dec 14 brief 0. Orchestrator mints again 2026-12-20T01:20Z (under 5 days). D1 unchanged for 10 days: 1,693 leads, 1,121 HUMAN_REVIEW, last event 2026-12-05T11:30Z.
