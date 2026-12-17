@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-17 (daily partner run 57, 06:36 CT)
+
+Credit out day 13. Prospector runner runs 175 (Dec 16 12:32), 176 (21:46), 177 (Dec 17 02:28) and 178 (09:54 to 10:45 UTC) all idle: 287 log lines each, only RUNNER_STARTED and RUNNER_STOPPED, 0 Claude calls, 0 campaigns. Failed calls since Dec 5 still 2,941; FAILED campaigns with the credit error 118; reset rows 0; flags moved 0; campaigns minted since the Dec 16 brief 0. Orchestrator mints again 2026-12-20T01:20Z (under 3 days, Friday 7:20 PM CT). D1 unchanged for 12 days: 1,693 leads, 1,121 HUMAN_REVIEW, last event 2026-12-05T11:30Z.
+
+Lightscout Dec 17 (odd day): email-backfill-2026-12-17 audited the whole pool for the first time: 1,039 email-blank leads, 510 with no website, 4 social or booking only, 525 with a real site and every one already checked in an earlier backfill doc, so 0 candidates. Nineteenth empty backfill. The odd-day mode is provably exhausted, not just stalled. Inbox 24 h: nothing. No LS-ERROR or reply alerts. Vivid drafts unchanged (newest Nov 30). Connor: no new session since Dec 14 00:18 UTC; 17 briefs, 0 replies. trenches-hq main bb4fb15, 11 PRs, workflow active.
+
+Brief sent: "Trenches partner brief, December 17". One ask unchanged: top up with auto-reload and run the Dec 7 reset SQL before Dec 20 01:20 UTC. Dashboard v67 with history/2026-12-17. No flags, no deploys, no D1 writes.
+
 ## 2026-12-16 (daily partner run 56, 06:36 CT)
 
 Credit out day 12. Prospector runner run 174 (01:16 to 02:06 UTC) idle: 287 log lines, 0 Claude calls, 0 campaigns. Run 175 started 12:32 UTC and was still running at brief time (runner_status last seen 12:36:52 UTC); its log is read tomorrow. Failed calls since Dec 5 still 2,941; FAILED campaigns with the credit error 118; reset rows 0; flags moved 0; campaigns minted since the Dec 15 brief 0. Orchestrator mints again 2026-12-20T01:20Z (under 4 days). D1 unchanged for 11 days: 1,693 leads, 1,121 HUMAN_REVIEW, last event 2026-12-05T11:30Z.
