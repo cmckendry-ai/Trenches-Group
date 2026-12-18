@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-18 (daily partner run 58, 06:36 CT)
+
+Credit out day 14. Prospector runner runs 179 (Dec 17 16:37), 180 (21:15), 181 (Dec 18 00:45) and 182 (06:38 to 07:28 UTC) all idle: 287 log lines each, only RUNNER_STARTED and RUNNER_STOPPED, 0 Claude calls, 0 campaigns. Failed calls since Dec 5 still 2,941; FAILED campaigns with the credit error 118; reset rows 0; flags moved 0; campaigns minted since the Dec 17 brief 0. Re-queried prospector_jobs: 140 rows, earliest last_run_at 2026-11-29T01:20:03Z, 20 jobs in that first batch, so 20 become due at 2026-12-20T01:20Z and the orchestrator mints 20 campaigns at that moment. Correction: that is Saturday Dec 19 7:20 PM CT; the Dec 16 and 17 briefs said Friday. D1 unchanged for 13 days: 1,693 leads, 1,121 HUMAN_REVIEW, last event 2026-12-05T11:30Z.
+
+Lightscout Dec 18 (even day, new leads): spring-hill-hendersonville-gallatin-new-categories-2026-12-18, 0 leads written, status partial, "no ratings obtainable for candidates", search only. Even days since Dec 14: 3, 0, 0. Without a Maps or browser tool neither mode produces; pause is back on the table. Inbox 24 h: nothing. No LS-ERROR or reply alerts. Vivid drafts unchanged (newest Nov 30). Connor: no new session since Dec 14 00:18 UTC; 18 briefs, 0 replies. trenches-hq main bb4fb15, 11 PRs, workflow active. Weekly Insights fires today 22:04 UTC, read tomorrow.
+
+Brief sent: "Trenches partner brief, December 18". One ask unchanged: top up with auto-reload and run the Dec 7 reset SQL before Dec 20 01:20 UTC. Dashboard v68 with history/2026-12-18. No flags, no deploys, no D1 writes.
+
 ## 2026-12-17 (daily partner run 57, 06:36 CT)
 
 Credit out day 13. Prospector runner runs 175 (Dec 16 12:32), 176 (21:46), 177 (Dec 17 02:28) and 178 (09:54 to 10:45 UTC) all idle: 287 log lines each, only RUNNER_STARTED and RUNNER_STOPPED, 0 Claude calls, 0 campaigns. Failed calls since Dec 5 still 2,941; FAILED campaigns with the credit error 118; reset rows 0; flags moved 0; campaigns minted since the Dec 16 brief 0. Orchestrator mints again 2026-12-20T01:20Z (under 3 days, Friday 7:20 PM CT). D1 unchanged for 12 days: 1,693 leads, 1,121 HUMAN_REVIEW, last event 2026-12-05T11:30Z.
