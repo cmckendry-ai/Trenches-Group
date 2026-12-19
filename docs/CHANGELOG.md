@@ -3,6 +3,16 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-19 (daily partner run 59, 06:36 CT)
+
+Credit out day 15, last brief before the orchestrator wakes at 2026-12-20T01:20Z (Saturday 7:20 PM CT, about 12.5 hours after this run). Prospector runner runs 183 (Dec 18 13:55), 184 (18:56), 185 (22:49), 186 (Dec 19 02:14) and 187 (08:00 to 08:51 UTC) all idle: 0 Claude calls, 0 campaigns, only RUNNER_STARTED and RUNNER_STOPPED. Run 184 had 5 extra log lines: a transient "Repository not found" on checkout that retried after 11 s and succeeded, not a Trenches fault. Failed calls since Dec 5 still 2,941; FAILED campaigns with the credit error 118; reset rows 0; flags moved 0; minted since the Dec 18 brief 0. D1 unchanged for 14 days: 1,693 leads, 1,121 HUMAN_REVIEW, last event 2026-12-05T11:30Z.
+
+Weekly Insights (Dec 18 22:04 UTC, 84 s) read: same picture, 0 across the scoreboard vs 151 leads the week before, Stripe refused a third week, suggestion 1 is the same top-up-or-flag decision with the same Saturday 7:20 PM CT deadline, suggestion 2 is a runner stop-loss on the credit error (PR 22 covers part), suggestion 4 is a batch-approve screen for HUMAN_REVIEW, suggestion 5 is pause Lightscout or give it a tool. Its three decisions for Connor match the dashboard list. Both routines now converge on the same ask with no reply.
+
+Lightscout Dec 19 (odd day): email-backfill-2026-12-19 repeated the full-pool audit, 0 candidates in 1,039, twentieth empty backfill. Inbox 24 h: nothing. No LS-ERROR or reply alerts. Vivid drafts unchanged (newest Nov 30), Sunday batch due Dec 20 evening CT. Connor: no new session since Dec 14 00:18 UTC; 19 briefs, 0 replies. trenches-hq main bb4fb15, 11 PRs, workflow active.
+
+Brief sent: "Trenches partner brief, December 19". One ask unchanged, now with the exact flag UPDATE included as the alternative. Dashboard v69 with history/2026-12-19. No flags, no deploys, no D1 writes.
+
 ## 2026-12-18 (daily partner run 58, 06:36 CT)
 
 Credit out day 14. Prospector runner runs 179 (Dec 17 16:37), 180 (21:15), 181 (Dec 18 00:45) and 182 (06:38 to 07:28 UTC) all idle: 287 log lines each, only RUNNER_STARTED and RUNNER_STOPPED, 0 Claude calls, 0 campaigns. Failed calls since Dec 5 still 2,941; FAILED campaigns with the credit error 118; reset rows 0; flags moved 0; campaigns minted since the Dec 17 brief 0. Re-queried prospector_jobs: 140 rows, earliest last_run_at 2026-11-29T01:20:03Z, 20 jobs in that first batch, so 20 become due at 2026-12-20T01:20Z and the orchestrator mints 20 campaigns at that moment. Correction: that is Saturday Dec 19 7:20 PM CT; the Dec 16 and 17 briefs said Friday. D1 unchanged for 13 days: 1,693 leads, 1,121 HUMAN_REVIEW, last event 2026-12-05T11:30Z.
