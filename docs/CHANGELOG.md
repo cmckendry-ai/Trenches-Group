@@ -3,6 +3,16 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-22 (daily partner run 62, 06:36 CT)
+- Connor answered the Dec 21 brief through the session buttons: "Top-up done" (00:12 UTC), "Reset SQL run" (00:21), "Re-ran on prod" (00:23). Production shows none of the three: reset rows 0, burned 146. The partner verified each click by query within minutes and reported the miss each time.
+- Runner runs 199 (01:28 to 02:18 UTC) and 200 (08:57 to 09:47 UTC): 212 Claude calls, all refused with "Credit balance is too low · Add funds: clau.de/add-funds", 0 PROVIDER_SUCCESS. The 8 campaigns due at 00:00 UTC minted 02:10 to 02:12 UTC and all FAILED. Refused calls 3,649 since Dec 5. Campaigns FAILED 540, COMPLETED 78, PAUSED 2. Events 0 for 17 days. Leads 1,693, 0 new.
+- Runner key source confirmed from prospector-runner.yml: GitHub Actions secret ANTHROPIC_API_KEY (line 44). The brief's one ask: put a funded org's key in that secret; verification is PROVIDER_SUCCESS in the next runner log. Next due: 6 jobs at 2026-12-23T00:00Z.
+- Monday Dec 21 routines read: Monday Brief sent 13:05 UTC (48 s); Books refresh stopped 13:06 UTC, Stripe connector not authorized (12th Monday); Marketplace Monitor stopped 13:50 UTC, no Chrome (13th Monday).
+- Smartlead 401 continues (LS-ERROR Dec 20 and Dec 21). Lightscout Dec 22 run fired 08:21 UTC, no coverage doc by 12:37 UTC. Social batch draft unanswered. Inbox empty. Two Connor sessions from the Vivid PC (Dec 21 23:57 UTC, Dec 22 00:02 UTC), the first since Nov 29.
+- Practice rule added to business-partner/ROUTINE-PROMPT.md: a reply saying a step is done is a claim, verified by query in the same turn.
+- Dashboard v73 with history/2026-12-22; attention list rewritten (8 burned, reset not landed, Monday counts).
+- Still broken: API credit behind the runner key, Smartlead key, Stripe connector, Marketplace needs the PC, OUTREACH_ENABLED false, HUMAN_REVIEW backlog.
+
 ## 2026-12-21 (daily partner run 61, 06:36 CT)
 
 - Outcome C. The orchestrator minted 20 campaigns 2026-12-21T02:10:03Z to 02:10:13Z, one minute into runner run 196 (02:09 to 02:59 UTC), as the Dec 20 brief forecast (first runner window after 00:00 UTC). Run 196: 1,004 log lines, 17 campaign ids, 400 lines of `Credit balance is too low`, 100 PROVIDER_FAILED, 100 DISCOVERY_ERROR, 0 PROVIDER_SUCCESS. Run 197 (08:57 to 09:48 UTC): 459 lines, 4 campaign ids, 96 credit lines, 24 PROVIDER_FAILED. All 20 FAILED after 6 attempts each. Burned since Dec 5: 138 (was 118). Refused calls since Dec 5: 3,437 (was 2,941).
