@@ -3,6 +3,16 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-23 (daily partner run 63, 06:36 CT)
+- D1 unreadable this run: the Cloudflare Developer Platform connector refused its existing sign-in. All database figures below are log arithmetic on top of the Dec 22 D1 totals. Connor must reauthorize the connector at claude.ai/customize/connectors.
+- Runner run 203 (02:24 to 03:14 UTC) claimed the 6 campaigns due at 2026-12-23T00:00Z and refused all 144 Claude calls ("Credit balance is too low"), 36 PROVIDER_FAILED, 0 PROVIDER_SUCCESS. Runs 201, 202 and 204 idle (287 lines). Burned 152 (146 + 6), refused 3,793 (3,649 + 144) since Dec 5.
+- The GitHub proxy refuses the Actions secrets endpoint, so the last-updated time of ANTHROPIC_API_KEY cannot be read; the log is the only evidence that the key still had no credit at 02:24 UTC.
+- Next due: 2 jobs at 2026-12-26T00:00Z, then 20, 6, 20, 17, 20, 3, 18 through Jan 2 (104 markets Dec 27 to Jan 2). Brief states the three-day lull and the cost of missing Dec 26 (2 FAILED rows).
+- One ask (second time, moves to the dashboard after today): a funded org's key into the trenches-hq secret ANTHROPIC_API_KEY, verified by PROVIDER_SUCCESS in the first runner log after the Dec 26 mint.
+- Smartlead 401 continues (LS-ERROR Dec 22 13:03 UTC). Lightscout Dec 23 backfill: 1 checked, 0 found, 22nd empty odd day; its note says the Dec 22 run wrote one phone-only lead and no coverage doc. No Connor session since Dec 22 00:02 UTC, no answer to the Dec 22 question, inbox empty, drafts unchanged.
+- Dashboard v74 with history/2026-12-23; attention list rewritten (152 burned, D1 unreadable, Dec 26 lull).
+- Still broken: API credit behind the runner key, Cloudflare connector sign-in, Smartlead key, Stripe connector, Marketplace needs the PC, OUTREACH_ENABLED false, HUMAN_REVIEW backlog.
+
 ## 2026-12-22 (daily partner run 62, 06:36 CT)
 - Connor answered the Dec 21 brief through the session buttons: "Top-up done" (00:12 UTC), "Reset SQL run" (00:21), "Re-ran on prod" (00:23). Production shows none of the three: reset rows 0, burned 146. The partner verified each click by query within minutes and reported the miss each time.
 - Runner runs 199 (01:28 to 02:18 UTC) and 200 (08:57 to 09:47 UTC): 212 Claude calls, all refused with "Credit balance is too low · Add funds: clau.de/add-funds", 0 PROVIDER_SUCCESS. The 8 campaigns due at 00:00 UTC minted 02:10 to 02:12 UTC and all FAILED. Refused calls 3,649 since Dec 5. Campaigns FAILED 540, COMPLETED 78, PAUSED 2. Events 0 for 17 days. Leads 1,693, 0 new.
