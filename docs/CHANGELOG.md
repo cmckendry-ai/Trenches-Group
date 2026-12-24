@@ -3,6 +3,16 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-24 (daily partner run 64, 06:36 CT)
+- GitHub Actions stopped the Prospector runner: runs 206 (2026-12-23T22:59Z), 207 (2026-12-24T03:17Z) and 208 (11:30Z) failed in 9 seconds with zero steps. Job annotation: "The job was not started because recent account payments have failed or your spending limit needs to be increased." Last good window: run 205, 17:21 to 18:11 UTC Dec 23 (idle). Same head sha bb4fb15 throughout, so no code change is involved.
+- Actions minutes since 2026-11-28 (gh api runs, 74 rows): Prospector runner 70 runs, 3,224 minutes, 50.4 min per successful run. Every run since Dec 5 11:30 UTC was idle or burned markets. The workflow cron is hourly (17 past); GitHub delivered 4 to 6 windows a day, each held 50 minutes regardless of work.
+- Consequence from the orchestrator code: no runner heartbeat means NO_RUNNER_ONLINE, so nothing mints and nothing burns until Actions runs again. The Dec 26 (2) and Dec 27 (20) batches are paused by GitHub, not by Connor.
+- One ask in the brief: fix the Anthropic key (trenches-hq secret ANTHROPIC_API_KEY) BEFORE fixing Actions billing, then the reset SQL (152 rows). Verification: PROVIDER_SUCCESS in the first runner log after Actions resumes. Recommendation for Forge: exit the runner when nothing is READY, or dispatch it from the orchestrator, before re-funding Actions.
+- D1 unreadable again (Cloudflare connector refused its sign-in); D1 figures are the Dec 22 read. Smartlead 401 continues (LS-ERROR Dec 23 13:03 UTC). Lightscout Dec 24 even-day run: no coverage doc by 12:36 UTC. No Connor session since Dec 22 00:02 UTC; no reply to the Dec 22 or Dec 23 questions. Inbox: marketing only.
+- Practice rule added to business-partner/ROUTINE-PROMPT.md: price every idle loop against its budget and state the exhaustion date.
+- Dashboard v75 with history/2026-12-24; attention list rewritten (runner stopped by GitHub, order of operations).
+- Still broken: Actions billing, API credit behind the runner key, Cloudflare connector sign-in, Smartlead key, Stripe connector, Marketplace needs the PC, OUTREACH_ENABLED false, HUMAN_REVIEW backlog.
+
 ## 2026-12-23 (daily partner run 63, 06:36 CT)
 - D1 unreadable this run: the Cloudflare Developer Platform connector refused its existing sign-in. All database figures below are log arithmetic on top of the Dec 22 D1 totals. Connor must reauthorize the connector at claude.ai/customize/connectors.
 - Runner run 203 (02:24 to 03:14 UTC) claimed the 6 campaigns due at 2026-12-23T00:00Z and refused all 144 Claude calls ("Credit balance is too low"), 36 PROVIDER_FAILED, 0 PROVIDER_SUCCESS. Runs 201, 202 and 204 idle (287 lines). Burned 152 (146 + 6), refused 3,793 (3,649 + 144) since Dec 5.
