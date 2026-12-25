@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-25 (daily partner run 65, 06:36 CT)
+- GitHub Actions refused runner runs 209 (2026-12-24T18:46Z), 210 (23:28Z) and 211 (2026-12-25T06:05Z), each in 8 seconds with the billing annotation; six refused jobs in a row since Dec 23 22:59 UTC. No runner heartbeat since 18:11 UTC Dec 23, so the orchestrator mints nothing: burned stays 152, refused 3,793. The same block covers Deploy app, Test apps and Site edit runner.
+- D1 unreadable third day (Cloudflare connector sign-in refused). No database figure fresher than Dec 22.
+- Order-of-operations ask repeated (second time): Anthropic key into the trenches-hq secret, then Actions billing, then the reset SQL (152 rows). Moves to the dashboard only from Dec 26.
+- Smartlead 401 continues (LS-ERROR Dec 24 13:03 UTC, sixth). Lightscout Dec 25 backfill: 0 checked, 0 found, 23rd empty odd day (pool 1,041, 188 coverage docs); no Dec 24 coverage doc. Connor's client site-update email went out Dec 22 00:08 UTC, no reply on the thread. No Connor session since Dec 22 00:02 UTC; no answer to the Dec 22, 23, 24 questions. Inbox: nothing from a person.
+- Dashboard v76 with history/2026-12-25.
+- Still broken: Actions billing, API credit behind the runner key, Cloudflare connector sign-in, Smartlead key, Stripe connector, Marketplace needs the PC, OUTREACH_ENABLED false, HUMAN_REVIEW backlog.
+
 ## 2026-12-24 (daily partner run 64, 06:36 CT)
 - GitHub Actions stopped the Prospector runner: runs 206 (2026-12-23T22:59Z), 207 (2026-12-24T03:17Z) and 208 (11:30Z) failed in 9 seconds with zero steps. Job annotation: "The job was not started because recent account payments have failed or your spending limit needs to be increased." Last good window: run 205, 17:21 to 18:11 UTC Dec 23 (idle). Same head sha bb4fb15 throughout, so no code change is involved.
 - Actions minutes since 2026-11-28 (gh api runs, 74 rows): Prospector runner 70 runs, 3,224 minutes, 50.4 min per successful run. Every run since Dec 5 11:30 UTC was idle or burned markets. The workflow cron is hourly (17 past); GitHub delivered 4 to 6 windows a day, each held 50 minutes regardless of work.
