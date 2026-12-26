@@ -3,6 +3,14 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-26 (daily partner run 66, 06:36 CT)
+- GitHub Actions refused runner runs 212 to 215 (2026-12-25T13:51Z, 19:51Z, 2026-12-26T00:01Z, 05:56Z), ten refused jobs in a row since Dec 23 22:59 UTC, same billing annotation. No heartbeat since 18:11 UTC Dec 23; burned 152, refused 3,793, unchanged.
+- D1 unreadable fourth day (Cloudflare connector sign-in refused). The brief's one ask is now the connector sign-in, verifiable by tomorrow's D1 query. The order-of-operations ask (key, then billing, then reset) moved to the dashboard after two briefs.
+- Weekly Insights (fired 2026-12-25T22:05Z) read: it sources from the partner briefs in Sent, so it echoes them. Kept: suggestion 4 (Forge: stop loss plus billing check in the runner and briefs, alert once) and its three decisions (copy-paste fix steps; Skinny P-1004 with Q-1004 voided; drop two prospects), all already on the dashboard.
+- Lightscout Dec 26 even day: 5 leads written, 4 with email (coffee and bakery, Clarksville and Cookeville), best even day since Dec 14; about 109 pending upload, no key. Smartlead 401 continues (LS-ERROR Dec 25 13:03 UTC, seventh). No Connor session since Dec 22 00:02 UTC; no reply to the Dec 22 to 25 questions; inbox nothing from a person.
+- Dashboard v77 with history/2026-12-26; attention list updated (ten refused jobs, connector day 4, Lightscout result).
+- Still broken: Actions billing, API credit behind the runner key, Cloudflare connector sign-in, Smartlead key, Stripe connector, Marketplace needs the PC, OUTREACH_ENABLED false, HUMAN_REVIEW backlog.
+
 ## 2026-12-25 (daily partner run 65, 06:36 CT)
 - GitHub Actions refused runner runs 209 (2026-12-24T18:46Z), 210 (23:28Z) and 211 (2026-12-25T06:05Z), each in 8 seconds with the billing annotation; six refused jobs in a row since Dec 23 22:59 UTC. No runner heartbeat since 18:11 UTC Dec 23, so the orchestrator mints nothing: burned stays 152, refused 3,793. The same block covers Deploy app, Test apps and Site edit runner.
 - D1 unreadable third day (Cloudflare connector sign-in refused). No database figure fresher than Dec 22.
