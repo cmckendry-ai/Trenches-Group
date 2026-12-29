@@ -3,6 +3,12 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-29 (session check, 2026-12-29T01:30Z, not a scheduled run)
+- The partner missed three scheduled runs: daily 2026-12-27 and 2026-12-28, and weekly self evaluation 9 (2026-12-28T00:36Z). The scheduler stopped them before start because the session's model needed usage credits on the owner's plan, then turned both routines off. Both were still off at this check. No docs/reviews/2026-12-27-weekly.md exists.
+- Connor reported the Cloudflare connector signed in. Checked in the same turn: this session's connection was refused again, so D1 is still unread since 2026-12-22T12:36Z.
+- GitHub Actions still refuses the runner on billing: 20 refused jobs from run 206 (2026-12-23T22:59Z) to run 225 (2026-12-28T19:04Z), 0 successes.
+- Smartlead 401 continues (LS-ERROR mails Dec 26, 27, 28).
+
 ## 2026-12-26 (daily partner run 66, 06:36 CT)
 - GitHub Actions refused runner runs 212 to 215 (2026-12-25T13:51Z, 19:51Z, 2026-12-26T00:01Z, 05:56Z), ten refused jobs in a row since Dec 23 22:59 UTC, same billing annotation. No heartbeat since 18:11 UTC Dec 23; burned 152, refused 3,793, unchanged.
 - D1 unreadable fourth day (Cloudflare connector sign-in refused). The brief's one ask is now the connector sign-in, verifiable by tomorrow's D1 query. The order-of-operations ask (key, then billing, then reset) moved to the dashboard after two briefs.
