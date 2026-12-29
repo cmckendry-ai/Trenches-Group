@@ -3,6 +3,10 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-29 (weekly self evaluation 9, written by hand for the week ending 2026-12-27)
+- Wrote `docs/reviews/2026-12-27-weekly.md`. Week: 34 markets minted and burned (152 total), 17 runner jobs refused on GitHub billing, 0 leads, 0 events, 0 commits to trenches-hq, partner 6 of 7 daily runs and the weekly run blocked by the usage credit stop. New findings: Connor was active in Hyperagent on Dec 22 while the partner reported him silent; the Dec 28 social batch aborted with no draft; the books routine holds a stale spreadsheet ID; 48 jobs due now.
+- Both partner routines turned back on 2026-12-29T01:32Z at Connor's request. The scheduler repeated its usage credit warning, so the Dec 29 06:36 CT run is the test.
+
 ## 2026-12-29 (session check, 2026-12-29T01:30Z, not a scheduled run)
 - The partner missed three scheduled runs: daily 2026-12-27 and 2026-12-28, and weekly self evaluation 9 (2026-12-28T00:36Z). The scheduler stopped them before start because the session's model needed usage credits on the owner's plan, then turned both routines off. Both were still off at this check. No docs/reviews/2026-12-27-weekly.md exists.
 - Connor reported the Cloudflare connector signed in. Checked in the same turn: this session's connection was refused again, so D1 is still unread since 2026-12-22T12:36Z.
