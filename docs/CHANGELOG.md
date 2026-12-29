@@ -6,6 +6,7 @@ the repo. Write it at the end of every session.
 ## 2026-12-29 (session check, 2026-12-29T01:30Z, not a scheduled run)
 - The partner missed three scheduled runs: daily 2026-12-27 and 2026-12-28, and weekly self evaluation 9 (2026-12-28T00:36Z). The scheduler stopped them before start because the session's model needed usage credits on the owner's plan, then turned both routines off. Both were still off at this check. No docs/reviews/2026-12-27-weekly.md exists.
 - Connor reported the Cloudflare connector signed in. Checked in the same turn: this session's connection was refused again, so D1 is still unread since 2026-12-22T12:36Z.
+- Update 2026-12-29T01:33Z: Cloudflare connector reconnected by Connor and verified by D1 query. First read since Dec 22: campaigns FAILED 546, COMPLETED 78, PAUSED 2; burned on the credit error 152, reset rows 0; leads 1,693 (newest 2026-12-05T11:30Z); events since Dec 22: 0; prospector jobs due now 48; last runner heartbeat 2026-12-23T18:11Z. Flags unchanged. Stripe connector still needs reconnect.
 - GitHub Actions still refuses the runner on billing: 20 refused jobs from run 206 (2026-12-23T22:59Z) to run 225 (2026-12-28T19:04Z), 0 successes.
 - Smartlead 401 continues (LS-ERROR mails Dec 26, 27, 28).
 
