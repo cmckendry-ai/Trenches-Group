@@ -3,6 +3,11 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-29 (website fixes PR)
+- Opened trenches-hq PR 37 at Connor's request: accessibility and privacy fixes for trenchesgroup.com and vividlightscapes.com. Automated scan failures went from 224 to 0 on Trenches and 92 to 0 on Vivid. Adds a Vivid privacy policy, adds Clarity and cookies to the Trenches policy, adds three security headers. Not merged, not deployed. Deploying needs GitHub billing fixed.
+- Before it goes live: Connor confirms the policy promises listed in the PR, and a lawyer reads both policies. The Fenlo site is not included, its fixes go past Chap first.
+- Still broken, found today: the trenchesgroup.com chat bubble script returns 404, so the chat does not load. The Trenches chatbot intake form has no destination set, so it cannot submit.
+
 ## 2026-12-29 (runner PR and website compliance check)
 - Opened trenches-hq PR 34 at Connor's request: the runner exits after 5 idle minutes and stops on a Claude credit or key error without failing campaigns. Not merged. Merging makes it live, with no deploy step. PR 22 edits the same two files.
 - Checked trenchesgroup.com, vividlightscapes.com and fenloservices.com for accessibility, cookies and security, from source and live. Contrast failures on all three. Google Analytics and Microsoft Clarity load on the Vivid and Fenlo sites with no privacy policy. The Trenches policy does not mention Clarity. The Fenlo review approval link publishes on a plain page load. No site was changed.
