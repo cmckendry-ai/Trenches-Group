@@ -3,6 +3,10 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-29 (partner brief cut to Monday and Thursday)
+- Connor said yes to weekly review 9, decision 3. The Trenches Business Partner schedule changed from daily to Monday and Thursday 06:36 CT, until the Anthropic key and GitHub billing are fixed. Next run 2026-12-31T12:36Z. That run, not Dec 29, is now the test of the usage credit warning.
+- Three practice notes added to business-partner/ROUTINE-PROMPT.md: the new cadence, check Hyperagent before calling Connor quiet, never tag a future run [Certain].
+
 ## 2026-12-29 (weekly self evaluation 9, written by hand for the week ending 2026-12-27)
 - Wrote `docs/reviews/2026-12-27-weekly.md`. Week: 34 markets minted and burned (152 total), 17 runner jobs refused on GitHub billing, 0 leads, 0 events, 0 commits to trenches-hq, partner 6 of 7 daily runs and the weekly run blocked by the usage credit stop. New findings: Connor was active in Hyperagent on Dec 22 while the partner reported him silent; the Dec 28 social batch aborted with no draft; the books routine holds a stale spreadsheet ID; 48 jobs due now.
 - Both partner routines turned back on 2026-12-29T01:32Z at Connor's request. The scheduler repeated its usage credit warning, so the Dec 29 06:36 CT run is the test.
