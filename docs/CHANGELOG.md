@@ -3,6 +3,11 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-29 (runner PR and website compliance check)
+- Opened trenches-hq PR 34 at Connor's request: the runner exits after 5 idle minutes and stops on a Claude credit or key error without failing campaigns. Not merged. Merging makes it live, with no deploy step. PR 22 edits the same two files.
+- Checked trenchesgroup.com, vividlightscapes.com and fenloservices.com for accessibility, cookies and security, from source and live. Contrast failures on all three. Google Analytics and Microsoft Clarity load on the Vivid and Fenlo sites with no privacy policy. The Trenches policy does not mention Clarity. The Fenlo review approval link publishes on a plain page load. No site was changed.
+- Allowed the public website addresses in this environment's network settings, approved by Connor.
+
 ## 2026-12-29 (partner brief cut to Monday and Thursday)
 - Connor said yes to weekly review 9, decision 3. The Trenches Business Partner schedule changed from daily to Monday and Thursday 06:36 CT, until the Anthropic key and GitHub billing are fixed. Next run 2026-12-31T12:36Z. That run, not Dec 29, is now the test of the usage credit warning.
 - Three practice notes added to business-partner/ROUTINE-PROMPT.md: the new cadence, check Hyperagent before calling Connor quiet, never tag a future run [Certain].
