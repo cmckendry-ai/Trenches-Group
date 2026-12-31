@@ -3,6 +3,18 @@
 Dated, newest first. One line per thing that changed in prod, in flags, or in
 the repo. Write it at the end of every session.
 
+## 2026-12-31 (partner run, 06:36 CT, first on the Monday and Thursday schedule)
+- The run started on schedule, so the usage credit stop that blocked Dec 27 and 28 did not block this one.
+- Website PRs collide. Connor's PC session opened trenches-hq PRs 35 (Trenches), 36 (Fenlo) and 38 (Vivid) between 01:53Z and 02:01Z on 2026-12-29, while the partner was building PR 37 for the same sites. Trial merges: 37 conflicts with 35 in 4 files and with 38 in 9. PRs 35 and 38 merge cleanly together.
+- Partner error: PR 37 was built from main, and the live Vivid site matches PR 31, which is not merged. Deploying Vivid from main with only PR 37 would have restored the EverLights copy and reduced the quote form to one photo. Nothing was merged or deployed. Recommendation: use 35 and 38 (38 contains 31), close 37, redo only its leftovers on top. Waiting on Connor.
+- Axe scan of Connor's branches, desktop and phone width: PR 35 leaves failures on the home, outreach, privacy, onboarding, chatbot intake, intake, proposal, portal and social intake pages (57 per width over 11 pages). PR 38 leaves 6 contrast failures on each of 5 pages scanned, plus 3 label mismatches on the light show page. The JellyFish page was not scanned.
+- D1: 152 markets failed on credit, 0 reset rows, 85 jobs due (48 on Dec 29), 1,693 leads, 0 events since Dec 5, flags unchanged. Worker cron alive at 12:36Z.
+- GitHub Actions: runner runs 206 to 234 all refused on billing, 29 in a row. PR 34 is still open.
+- Order of operations changed: once PR 34 is merged, GitHub billing no longer has to wait for the Anthropic key, because the runner stops at the first refused call without failing campaigns. Tested locally only.
+- Vivid: Smartlead 401 continues (failure mails Dec 29 and 30). Lightscout Dec 29 and 31 backfill found 0, and there is no coverage doc for Dec 30. The live light show page still shows the season that ended Dec 27.
+- Practice rule added to business-partner/ROUTINE-PROMPT.md: before building a site fix, list open PRs and compare main with the live site.
+- Still broken: Actions billing (also blocks deploys), API credit behind the runner key, Smartlead key, Stripe connector, Trenches chat bubble 404 (fixed in PR 35), OUTREACH_ENABLED false, HUMAN_REVIEW 1,121.
+
 ## 2026-12-29 (website fixes PR)
 - Opened trenches-hq PR 37 at Connor's request: accessibility and privacy fixes for trenchesgroup.com and vividlightscapes.com. Automated scan failures went from 224 to 0 on Trenches and 92 to 0 on Vivid. Adds a Vivid privacy policy, adds Clarity and cookies to the Trenches policy, adds three security headers. Not merged, not deployed. Deploying needs GitHub billing fixed.
 - Before it goes live: Connor confirms the policy promises listed in the PR, and a lawyer reads both policies. The Fenlo site is not included, its fixes go past Chap first.
